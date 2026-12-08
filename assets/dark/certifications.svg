@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="ce-t ce-d">
+  <title id="ce-t">Verified IBM SkillsBuild Certifications</title>
+  <desc id="ce-d">IBM SkillsBuild Artificial Intelligence Fundamentals (Feb 21, 2026); Customer Engagement: Problem Solving and Process Controls (Feb 12, 2026); Customer Engagement: Communication and Personality Dynamics (Feb 12, 2026).</desc>
+  <defs>
+    <linearGradient id="ce-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F1B33"/><stop offset="1" stop-color="#080F1E"/></linearGradient>
+    <radialGradient id="ce-glow" cx="15%" cy="100%" r="70%"><stop offset="0" stop-color="#1D4ED8" stop-opacity=".42"/><stop offset="1" stop-color="#0F172A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ce-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".5" stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .ce-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ce-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .ce-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .ce-tile { animation: ce-in 1s cubic-bezier(.34,1.3,.64,1) both; }
+    .ce-edge { stroke-dasharray: 1088; stroke-dashoffset: 1088; animation: ce-edge 6s cubic-bezier(.65,0,.35,1) infinite; }
+    @keyframes ce-in { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+    @keyframes ce-edge { 0% { stroke-dashoffset: 1088; opacity: 1; } 40% { stroke-dashoffset: 0; opacity: 1; } 60%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ce-tile { animation: none; } .ce-edge { display: none; } }
+  </style>
+  <rect width="1200" height="260" rx="20" fill="url(#ce-bg)"/>
+  <rect width="1200" height="260" rx="20" fill="url(#ce-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="259" rx="19.5" fill="none" stroke="#38BDF8" stroke-opacity=".22"/>
+  <g class="ce-tile" style="animation-delay:0.20s"><g transform="translate(40 36)">
+    <rect width="356" height="188" rx="14" fill="#0D182D" stroke="#38BDF8" stroke-opacity=".30"/>
+    <rect width="356" height="188" rx="14" fill="none" stroke="url(#ce-edge)" stroke-width="1.3" class="ce-edge" style="animation-delay:2.00s"/>
+    <text class="ce-mono" x="24" y="38" font-size="11.5" letter-spacing="2.4" fill="#38BDF8">IBM SKILLSBUILD</text>
+    <circle cx="328" cy="33" r="3.5" fill="#38BDF8"/><circle cx="316" cy="33" r="3.5" fill="#2563EB"/>
+    <line x1="24" y1="56" x2="332" y2="56" stroke="#38BDF8" stroke-opacity=".18"/>
+    <text class="ce-serif" x="24" y="92" font-size="21" font-weight="300" fill="#F1F5F9">Artificial Intelligence</text>
+    <text class="ce-sans" x="24" y="120" font-size="14.5" fill="#BAE6FD">Fundamentals</text>
+    <text class="ce-mono" x="24" y="164" font-size="10.5" letter-spacing="1" fill="#94A3B8">Issued Feb 21, 2026 · Credly fab13010</text>
+  </g></g>
+  <g class="ce-tile" style="animation-delay:0.35s"><g transform="translate(422 36)">
+    <rect width="356" height="188" rx="14" fill="#0D182D" stroke="#38BDF8" stroke-opacity=".30"/>
+    <rect width="356" height="188" rx="14" fill="none" stroke="url(#ce-edge)" stroke-width="1.3" class="ce-edge" style="animation-delay:2.50s"/>
+    <text class="ce-mono" x="24" y="38" font-size="11.5" letter-spacing="2.4" fill="#38BDF8">IBM SKILLSBUILD</text>
+    <circle cx="328" cy="33" r="3.5" fill="#38BDF8"/><circle cx="316" cy="33" r="3.5" fill="#2563EB"/>
+    <line x1="24" y1="56" x2="332" y2="56" stroke="#38BDF8" stroke-opacity=".18"/>
+    <text class="ce-serif" x="24" y="92" font-size="21" font-weight="300" fill="#F1F5F9">Customer Engagement:</text>
+    <text class="ce-sans" x="24" y="120" font-size="14.5" fill="#BAE6FD">Problem Solving &amp; Process Controls</text>
+    <text class="ce-mono" x="24" y="164" font-size="10.5" letter-spacing="1" fill="#94A3B8">Issued Feb 12, 2026 · Credly 86e5d15b</text>
+  </g></g>
+  <g class="ce-tile" style="animation-delay:0.50s"><g transform="translate(804 36)">
+    <rect width="356" height="188" rx="14" fill="#0D182D" stroke="#38BDF8" stroke-opacity=".30"/>
+    <rect width="356" height="188" rx="14" fill="none" stroke="url(#ce-edge)" stroke-width="1.3" class="ce-edge" style="animation-delay:3.00s"/>
+    <text class="ce-mono" x="24" y="38" font-size="11.5" letter-spacing="2.4" fill="#38BDF8">IBM SKILLSBUILD</text>
+    <circle cx="328" cy="33" r="3.5" fill="#38BDF8"/><circle cx="316" cy="33" r="3.5" fill="#2563EB"/>
+    <line x1="24" y1="56" x2="332" y2="56" stroke="#38BDF8" stroke-opacity=".18"/>
+    <text class="ce-serif" x="24" y="92" font-size="21" font-weight="300" fill="#F1F5F9">Customer Engagement:</text>
+    <text class="ce-sans" x="24" y="120" font-size="14.5" fill="#BAE6FD">Communication &amp; Personality Dynamics</text>
+    <text class="ce-mono" x="24" y="164" font-size="10.5" letter-spacing="1" fill="#94A3B8">Issued Feb 12, 2026 · Credly 165e8323</text>
+  </g></g>
+</svg>

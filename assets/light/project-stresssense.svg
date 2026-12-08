@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="p4-t">
+  <title id="p4-t">StressSense: Real-time stress level detection and wellness tracking platform.</title>
+  <defs>
+    <linearGradient id="p4-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EFF6FF"/></linearGradient>
+    <radialGradient id="p4-glow" cx="82%" cy="30%" r="55%"><stop offset="0" stop-color="#BFDBFE" stop-opacity=".55"/><stop offset="1" stop-color="#EFF6FF" stop-opacity="0"/></radialGradient>
+    <pattern id="p4-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#2563EB" stroke-opacity=".09"/></pattern>
+    <filter id="p4-glowf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="p4-clip"><rect width="1200" height="370" rx="18"/></clipPath>
+    <linearGradient id="p4-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset=".45" stop-color="#0284C7"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .p4-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .p4-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .p4-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .p4-in { animation: p4-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .p4-d1 { animation-delay: .15s; } .p4-d2 { animation-delay: .4s; }
+    .p4-chip { animation: p4-chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes p4-chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .p4-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: p4-draw 2s cubic-bezier(.65,0,.35,1) .5s forwards; }
+    @keyframes p4-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes p4-draw { to { stroke-dashoffset: 0; } }
+    .p4-trace { stroke-dasharray: 564 3136; stroke-dashoffset: 3700; animation: p4-trace 7s linear infinite; }
+    @keyframes p4-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p4-in, .p4-chip { animation: none; } .p4-draw { animation: none; stroke-dashoffset: 0; } .p4-trace { display: none; } }
+  </style>
+  <g clip-path="url(#p4-clip)">
+    <rect width="1200" height="370" fill="url(#p4-bg)"/>
+    <rect x="720" width="480" height="370" fill="url(#p4-grid)"/>
+    <rect width="1200" height="370" fill="url(#p4-glow)"/>
+    <g class="p4-in p4-d1">
+      <text class="p4-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#1D4ED8">04 · COGNITIVE WELLNESS · WEB &amp; ANDROID</text>
+      <text class="p4-serif" x="54" y="126" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#0F172A">StressSense</text>
+      <text class="p4-sans" x="56" y="166" font-size="16.5" fill="#475569">Real-time stress level detection and wellness tracking platform.</text>
+      <text class="p4-mono" x="56" y="200" font-size="12.2" fill="#0369A1"><tspan fill="#1D4ED8">BUILT ›</tspan> Burnout monitoring, cognitive wellness flow &amp; cross-platform build</text>
+      <line class="p4-draw" x1="56" y1="226" x2="680" y2="226" stroke="#2563EB" stroke-opacity=".35"/>
+      <g transform="translate(56 266)"><text class="p4-serif" font-size="32" font-weight="300" fill="#0F172A">Web + App</text><text class="p4-sans" y="24" font-size="12.5" fill="#475569">Browser &amp; Android</text></g>
+      <g transform="translate(261 266)"><text class="p4-serif" font-size="32" font-weight="300" fill="#0F172A">Real-Time</text><text class="p4-sans" y="24" font-size="12.5" fill="#475569">Stress level detection</text></g>
+      <g transform="translate(466 266)"><text class="p4-serif" font-size="32" font-weight="300" fill="#0F172A">Wellness</text><text class="p4-sans" y="24" font-size="12.5" fill="#475569">Burnout tracking</text></g>
+      <g class="p4-chip" style="animation-delay:1.00s"><rect x="56" y="314" width="92" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-opacity=".35"/><text class="p4-mono" x="102" y="331" text-anchor="middle" font-size="11.5" fill="#1E3A8A">JavaScript</text></g><g class="p4-chip" style="animation-delay:1.12s"><rect x="156" y="314" width="57" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-opacity=".35"/><text class="p4-mono" x="184" y="331" text-anchor="middle" font-size="11.5" fill="#1E3A8A">HTML5</text></g><g class="p4-chip" style="animation-delay:1.24s"><rect x="221" y="314" width="71" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-opacity=".35"/><text class="p4-mono" x="256" y="331" text-anchor="middle" font-size="11.5" fill="#1E3A8A">Android</text></g><g class="p4-chip" style="animation-delay:1.36s"><rect x="300" y="314" width="64" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-opacity=".35"/><text class="p4-mono" x="332" y="331" text-anchor="middle" font-size="11.5" fill="#1E3A8A">Vercel</text></g>
+    </g>
+    <g class="p4-in p4-d2"><g transform="translate(0 35)">
+      <g transform="translate(860 30)">
+        <g transform="translate(0 200)">
+          <path d="M0 0 L120 -46 L280 -46 L160 0 Z" fill="#DBEAFE" fill-opacity=".85" stroke="#1D4ED8" stroke-opacity=".75" stroke-dasharray="5 4"/>
+          <text class="p4-mono" x="96" y="-17" font-size="10.5" fill="#0F172A" transform="skewX(-38) translate(14 0)">web &amp; android core</text>
+        </g>
+        <g transform="translate(0 158)">
+          <animateTransform attributeName="transform" type="translate" values="0 158; 0 152; 0 158" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1"/>
+          <path d="M0 0 L120 -46 L280 -46 L160 0 Z" fill="#EFF6FF" fill-opacity=".92" stroke="#2563EB" stroke-opacity=".5"/>
+          <text class="p4-mono" x="96" y="-17" font-size="10.5" fill="#0F172A" transform="skewX(-38) translate(14 0)">burnout logs</text>
+        </g>
+        <g transform="translate(0 116)">
+          <animateTransform attributeName="transform" type="translate" values="0 116; 0 104; 0 116" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1"/>
+          <path d="M0 0 L120 -46 L280 -46 L160 0 Z" fill="#EFF6FF" fill-opacity=".92" stroke="#2563EB" stroke-opacity=".5"/>
+          <text class="p4-mono" x="96" y="-17" font-size="10.5" fill="#0F172A" transform="skewX(-38) translate(14 0)">cognitive state</text>
+        </g>
+        <g transform="translate(0 74)">
+          <animateTransform attributeName="transform" type="translate" values="0 74; 0 56; 0 74" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1"/>
+          <path d="M0 0 L120 -46 L280 -46 L160 0 Z" fill="#EFF6FF" fill-opacity=".92" stroke="#2563EB" stroke-opacity=".5"/>
+          <text class="p4-mono" x="96" y="-17" font-size="10.5" fill="#0F172A" transform="skewX(-38) translate(14 0)">stress detection</text>
+        </g>
+      </g>
+      <text class="p4-mono" x="1176" y="270" text-anchor="end" font-size="10.5" letter-spacing="1.4" fill="#475569">REAL-TIME WELLNESS TRACKING · WEB + ANDROID</text>
+    </g></g>
+    <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#2563EB" stroke-opacity=".28"/>
+    <rect class="p4-trace" style="animation-delay:-5.1s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p4-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
