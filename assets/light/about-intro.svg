@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="ab-t ab-d">
   <title id="ab-t">About Piyush Gupta</title>
-  <desc id="ab-d">CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science 2022-2024. Secondary CR. Favorite language JavaScript and JS frameworks; Kairo AI in Python and TypeScript.</desc>
+  <desc id="ab-d">CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science 2022-2024. Secondary CR. Favorite language JavaScript and JS frameworks; shipped KavachScan (FastAPI, React, Docker) and building Kairo AI in Python and TypeScript.</desc>
   <defs>
     <linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EFF6FF"/></linearGradient>
     <radialGradient id="ab-glow" cx="80%" cy="20%" r="70%"><stop offset="0" stop-color="#BFDBFE" stop-opacity=".45"/><stop offset="1" stop-color="#EFF6FF" stop-opacity="0"/></radialGradient>
@@ -12,7 +12,7 @@
     <clipPath id="ab-c4"><rect class="ab-type" x="68" y="212" width="147" height="22" style="animation-delay:3.63s;animation-duration:0.48s;animation-timing-function:steps(12)"/></clipPath>
     <clipPath id="ab-c5"><rect class="ab-type" x="68" y="237" width="431" height="22" style="animation-delay:4.37s;animation-duration:0.53s;animation-timing-function:steps(1)"/></clipPath>
     <clipPath id="ab-c6"><rect class="ab-type" x="68" y="262" width="155" height="22" style="animation-delay:5.25s;animation-duration:0.44s;animation-timing-function:steps(13)"/></clipPath>
-    <clipPath id="ab-c7"><rect class="ab-type" x="68" y="287" width="525" height="22" style="animation-delay:5.81s;animation-duration:0.53s;animation-timing-function:steps(1)"/></clipPath>
+    <clipPath id="ab-c7"><rect class="ab-type" x="68" y="287" width="577" height="22" style="animation-delay:5.81s;animation-duration:0.53s;animation-timing-function:steps(1)"/></clipPath>
     <clipPath id="ab-c8"><rect class="ab-type" x="68" y="312" width="164" height="22" style="animation-delay:6.69s;animation-duration:0.49s;animation-timing-function:steps(14)"/></clipPath>
     <clipPath id="ab-c9"><rect class="ab-type" x="68" y="337" width="534" height="22" style="animation-delay:7.34s;animation-duration:0.53s;animation-timing-function:steps(1)"/></clipPath>
   </defs>
@@ -47,7 +47,7 @@
       <g clip-path="url(#ab-c4)"><text x="72" y="228" fill="#1D4ED8">$</text><text x="94" y="228" fill="#0F172A">cat role.txt</text></g>
       <g clip-path="url(#ab-c5)"><text x="72" y="253" fill="#1E3A8A">→</text><text x="94" y="253" fill="#475569">Secondary CR (SYCS) · HSC Science (2022–2024)</text></g>
       <g clip-path="url(#ab-c6)"><text x="72" y="278" fill="#1D4ED8">$</text><text x="94" y="278" fill="#0F172A">ls ./projects</text></g>
-      <g clip-path="url(#ab-c7)"><text x="72" y="303" fill="#1E3A8A">→</text><text x="94" y="303" fill="#475569">kairo-ai  fycs-study-hub  flash-crush-files  stresssense</text></g>
+      <g clip-path="url(#ab-c7)"><text x="72" y="303" fill="#1E3A8A">→</text><text x="94" y="303" fill="#475569">kavachscan  kairo-ai  fycs-study-hub  flash-crush  stresssense</text></g>
       <g clip-path="url(#ab-c8)"><text x="72" y="328" fill="#1D4ED8">$</text><text x="94" y="328" fill="#0F172A">echo $WORKFLOW</text></g>
       <g clip-path="url(#ab-c9)"><text x="72" y="353" fill="#1E3A8A">→</text><text x="94" y="353" fill="#475569">creativity + Gemini, Claude, ChatGPT, Antigravity, Cursor</text></g>
   </g>
@@ -64,9 +64,9 @@
     <g class="ab-card" style="animation-delay:1.7s"><g transform="translate(836 174)">
       <rect width="324" height="88" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-opacity=".38"/>
       <rect x="0" y="0" width="3" height="88" rx="1.5" fill="#1D4ED8"/>
-      <text class="ab-mono" x="22" y="26" font-size="10" letter-spacing="2" fill="#1D4ED8">AI &amp; DESKTOP</text>
-      <text class="ab-serif" x="22" y="58" font-size="28" font-weight="300" fill="#0F172A">Python + LLMs</text>
-      <text class="ab-sans" x="22" y="78" font-size="12" fill="#475569">Kairo AI · IBM AI certified</text>
+      <text class="ab-mono" x="22" y="26" font-size="10" letter-spacing="2" fill="#1D4ED8">BACKEND &amp; AI</text>
+      <text class="ab-serif" x="22" y="58" font-size="28" font-weight="300" fill="#0F172A">Python + FastAPI</text>
+      <text class="ab-sans" x="22" y="78" font-size="12" fill="#475569">KavachScan · Kairo AI · IBM AI cert</text>
     </g></g>
     <g class="ab-card" style="animation-delay:2.2s"><g transform="translate(836 278)">
       <rect width="324" height="88" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-opacity=".38"/>

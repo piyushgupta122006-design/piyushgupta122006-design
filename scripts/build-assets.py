@@ -360,7 +360,7 @@ def render_about(t: dict) -> str:
         ("$", "cat role.txt", 3.63, 0.48, 12),
         ("→", "Secondary CR (SYCS) · HSC Science (2022–2024)", 4.37, 0.53, 1),
         ("$", "ls ./projects", 5.25, 0.44, 13),
-        ("→", "kairo-ai  fycs-study-hub  flash-crush-files  stresssense", 5.81, 0.53, 1),
+        ("→", "kavachscan  kairo-ai  fycs-study-hub  flash-crush  stresssense", 5.81, 0.53, 1),
         ("$", "echo $WORKFLOW", 6.69, 0.49, 14),
         ("→", "creativity + Gemini, Claude, ChatGPT, Antigravity, Cursor", 7.34, 0.53, 1),
     ]
@@ -380,7 +380,7 @@ def render_about(t: dict) -> str:
 
     cards = [
         (70, "1.2s", "FAVORITE STACK", "JavaScript", "React · Next.js · Node.js · TypeScript"),
-        (174, "1.7s", "AI & DESKTOP", "Python + LLMs", "Kairo AI · IBM AI certified"),
+        (174, "1.7s", "BACKEND & AI", "Python + FastAPI", "KavachScan · Kairo AI · IBM AI cert"),
         (278, "2.2s", "CAMPUS & TEAM", "Secondary CR", "BNN College Bhiwandi · SYCS"),
     ]
     card_svg = []
@@ -398,7 +398,7 @@ def render_about(t: dict) -> str:
     term_fill = "#060C18" if t["bg_0"].startswith("#0") else "#F8FAFC"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="ab-t ab-d">
   <title id="ab-t">About Piyush Gupta</title>
-  <desc id="ab-d">CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science 2022-2024. Secondary CR. Favorite language JavaScript and JS frameworks; Kairo AI in Python and TypeScript.</desc>
+  <desc id="ab-d">CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science 2022-2024. Secondary CR. Favorite language JavaScript and JS frameworks; shipped KavachScan (FastAPI, React, Docker) and building Kairo AI in Python and TypeScript.</desc>
   <defs>
     <linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t['bg_0']}"/><stop offset="1" stop-color="{t['bg_1']}"/></linearGradient>
     <radialGradient id="ab-glow" cx="80%" cy="20%" r="70%"><stop offset="0" stop-color="{t['glow_strong']}" stop-opacity=".45"/><stop offset="1" stop-color="{t['glow_dim']}" stop-opacity="0"/></radialGradient>
@@ -691,12 +691,68 @@ def render_projects(t: dict) -> dict:
       </g>
       <text class="p4-mono" x="1176" y="270" text-anchor="end" font-size="10.5" letter-spacing="1.4" fill="{t['text_muted']}">REAL-TIME WELLNESS TRACKING · WEB + ANDROID</text>'''
 
+    is_dark = t["bg_0"].startswith("#0")
+    v_safe = "#34D399" if is_dark else "#047857"
+    v_warn = "#FBBF24" if is_dark else "#B45309"
+    v_danger = "#FB7185" if is_dark else "#BE123C"
+    vis_kavach = f'''      <g transform="translate(760 36)">
+        <rect x="0" y="14" width="416" height="44" rx="12" fill="{t['card']}" fill-opacity=".9" stroke="{t['border']}" stroke-opacity=".35"/>
+        <circle cx="24" cy="36" r="5" fill="{t['accent']}">
+          <animate attributeName="opacity" values="1;.3;1" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+        <text class="p0-mono" x="42" y="40" font-size="11.5" letter-spacing="1.2" fill="{t['text_main']}">PRE-CLICK TRIAGE · UPI · URL · APK</text>
+        <g transform="translate(0 78)">
+          <rect width="130" height="58" rx="10" fill="{t['pill_bg']}" stroke="{t['border']}" stroke-opacity=".35">
+            <animate attributeName="fill" values="{t['pill_bg']};{t['pill_active']};{t['pill_bg']};{t['pill_bg']}" keyTimes="0;.1;.25;1" dur="6s" begin="0.8s" repeatCount="indefinite"/>
+          </rect>
+          <text class="p0-mono" x="12" y="20" font-size="9" fill="{t['text_muted']}">01</text>
+          <text class="p0-mono" x="65" y="41" font-size="11" text-anchor="middle" fill="{t['text_main']}">UPI QR</text>
+        </g>
+        <g transform="translate(143 78)">
+          <rect width="130" height="58" rx="10" fill="{t['pill_bg']}" stroke="{t['border']}" stroke-opacity=".35">
+            <animate attributeName="fill" values="{t['pill_bg']};{t['pill_active']};{t['pill_bg']};{t['pill_bg']}" keyTimes="0;.1;.25;1" dur="6s" begin="2.4s" repeatCount="indefinite"/>
+          </rect>
+          <text class="p0-mono" x="12" y="20" font-size="9" fill="{t['text_muted']}">02</text>
+          <text class="p0-mono" x="65" y="41" font-size="11" text-anchor="middle" fill="{t['text_main']}">URL / SSRF</text>
+        </g>
+        <g transform="translate(286 78)">
+          <rect width="130" height="58" rx="10" fill="{t['pill_bg']}" stroke="{t['border']}" stroke-opacity=".35">
+            <animate attributeName="fill" values="{t['pill_bg']};{t['pill_active']};{t['pill_bg']};{t['pill_bg']}" keyTimes="0;.1;.25;1" dur="6s" begin="4.0s" repeatCount="indefinite"/>
+          </rect>
+          <text class="p0-mono" x="12" y="20" font-size="9" fill="{t['text_muted']}">03</text>
+          <text class="p0-mono" x="65" y="41" font-size="11" text-anchor="middle" fill="{t['text_main']}">APK / DEX</text>
+        </g>
+        <g transform="translate(0 154)" class="p0-mono" font-size="10" text-anchor="middle">
+          <rect x="0" y="0" width="128" height="32" rx="16" fill="{t['card']}" stroke="{v_safe}" stroke-opacity=".75"/>
+          <text x="64" y="20" fill="{v_safe}">SAFE 0–29</text>
+          <rect x="144" y="0" width="128" height="32" rx="16" fill="{t['card']}" stroke="{v_warn}" stroke-opacity=".75"/>
+          <text x="208" y="20" fill="{v_warn}">WARN 30–64</text>
+          <rect x="288" y="0" width="128" height="32" rx="16" fill="{t['card']}" stroke="{v_danger}" stroke-opacity=".75"/>
+          <text x="352" y="20" fill="{v_danger}">DANGER 65+</text>
+        </g>
+        <text class="p0-mono" x="416" y="220" font-size="10.5" text-anchor="end" letter-spacing="1.2" fill="{t['accent_bright']}">VERCEL + RENDER DOCKER · ZERO-AUTH STATELESS</text>
+        <text class="p0-mono" x="416" y="242" font-size="10" text-anchor="end" letter-spacing="1.2" fill="{t['text_muted']}">ZIP-BOMB GUARD · RATE LIMIT · 6 DEMO PRESETS</text>
+      </g>'''
+
     return {
+        "project-kavachscan.svg": render_project_card(
+            t,
+            "p0",
+            "0.0s",
+            "01 · CYBERSECURITY · FULL-STACK · v1.0.0",
+            "KavachScan",
+            "Pre-Click Triage",
+            "Indian scam triage for UPI QR codes, phishing URLs & malicious APKs.",
+            "FastAPI + Docker API, React/Vite UI, SSRF & zip-bomb guards",
+            [("3 Scanners", "UPI QR · URL · APK static"), ("40/40", "Backend unit tests"), ("Dual Mode", "SQLite + browser storage")],
+            ["FastAPI", "React", "Vite", "Docker", "Render", "Vercel"],
+            vis_kavach,
+        ),
         "project-kairo-ai.svg": render_project_card(
             t,
             "p1",
-            "0.0s",
-            "01 · DESKTOP AI ASSISTANT · PRIVATE REPO",
+            "-1.4s",
+            "02 · DESKTOP AI ASSISTANT · PRIVATE REPO",
             "Kairo AI",
             "Desktop-First",
             "Desktop-first AI assistant engineered for local automation and workflows.",
@@ -708,8 +764,8 @@ def render_projects(t: dict) -> dict:
         "project-fycs-study-hub.svg": render_project_card(
             t,
             "p2",
-            "-1.7s",
-            "02 · EDTECH PORTAL · TEAM COLLABORATION",
+            "-2.8s",
+            "03 · EDTECH PORTAL · TEAM COLLABORATION",
             "FYCS Study Hub",
             "",
             "Mobile-first CS portal for notes, practicals, PYQs & assignments.",
@@ -721,8 +777,8 @@ def render_projects(t: dict) -> dict:
         "project-flash-crush-files.svg": render_project_card(
             t,
             "p3",
-            "-3.4s",
-            "03 · FILE UTILITY · PRIVACY-FIRST · 2026",
+            "-4.2s",
+            "04 · FILE UTILITY · PRIVACY-FIRST · 2026",
             "Flash Crush-Files",
             "Compressify v2",
             "Fast, private, in-browser PDF & image compressor and format converter.",
@@ -734,8 +790,8 @@ def render_projects(t: dict) -> dict:
         "project-stresssense.svg": render_project_card(
             t,
             "p4",
-            "-5.1s",
-            "04 · COGNITIVE WELLNESS · WEB & ANDROID",
+            "-5.6s",
+            "05 · COGNITIVE WELLNESS · WEB & ANDROID",
             "StressSense",
             "",
             "Real-time stress level detection and wellness tracking platform.",
@@ -751,9 +807,9 @@ def render_toolkit(t: dict) -> str:
     panels = [
         (32, 32, "p1", "0.00s", "01  LANGUAGES", [("JavaScript", "40", "FAVORITE", "text_main"), ("TypeScript  ·  Python", "26", "", "text_main"), ("Java  ·  HTML  ·  CSS", "21", "", "text_muted")], ""),
         (420, 32, "p2", "-1.15s", "02  JS FRAMEWORKS & UI", [("React  ·  Next.js", "30", "", "text_main"), ("Tailwind CSS  ·  Vite", "24", "", "text_main"), ("Bootstrap", "22", "", "text_muted")], "RESPONSIVE CLIENT INTERFACES"),
-        (808, 32, "p3", "-2.30s", "03  BACKEND & CLOUD", [("Node.js  ·  Express", "30", "", "text_main"), ("Firebase  ·  Supabase", "24", "", "text_main"), ("REST APIs  ·  Vercel", "22", "", "text_muted")], "AUTH & SERVERLESS DEPLOYS"),
+        (808, 32, "p3", "-2.30s", "03  BACKEND & CLOUD", [("FastAPI  ·  Node.js", "30", "", "text_main"), ("Express · Firebase · Supabase", "21", "", "text_main"), ("SQLite · REST APIs · Render", "20", "", "text_muted")], "DOCKER · VERCEL · STATELESS API"),
         (32, 268, "p4", "-3.45s", "04  AI & AGENTIC IDES", [("Gemini · Claude · ChatGPT", "25", "", "text_main"), ("Antigravity · Cursor · Qoder", "23", "", "text_main"), ("Vibe Coding Workflow", "20", "", "text_muted")], "IBM AI FUNDAMENTALS CERTIFIED"),
-        (420, 268, "p5", "-4.60s", "05  DESKTOP & AUTOMATION", [("Python  ·  Batchfile", "28", "", "text_main"), ("GitHub Actions  ·  SVG", "24", "", "text_main"), ("Cross-Platform Builds", "21", "", "text_muted")], "KAIRO AI DESKTOP CORE"),
+        (420, 268, "p5", "-4.60s", "05  DESKTOP & AUTOMATION", [("Python  ·  Batchfile", "28", "", "text_main"), ("Docker  ·  GitHub Actions", "23", "", "text_main"), ("SVG · Static Analysis", "21", "", "text_muted")], "KAVACHSCAN & KAIRO AI CORE"),
         (808, 268, "p6", "-5.75s", "06  TOOLS & CS CORE", [("Git · GitHub · VS Code", "25", "", "text_main"), ("Postman · Figma · PowerShell", "21", "", "text_main"), ("B.Sc. CS · SYCS Core", "21", "", "text_muted")], ""),
     ]
     panel_svg = []
@@ -777,7 +833,7 @@ def render_toolkit(t: dict) -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="tc-title tc-desc">
   <title id="tc-title">Tech stack</title>
-  <desc id="tc-desc">Favorite stack JavaScript and JS frameworks (React, Next.js, Node.js, Express, TypeScript), Python, Batchfile, Tailwind CSS, Firebase, Supabase, Vercel, Git, Gemini, Claude, ChatGPT, Antigravity, Cursor, Qoder.</desc>
+  <desc id="tc-desc">Favorite stack JavaScript and JS frameworks (React, Next.js, Node.js, Express, TypeScript), FastAPI, Python, Batchfile, Docker, SQLite, Render, Tailwind CSS, Firebase, Supabase, Vercel, Git, Gemini, Claude, ChatGPT, Antigravity, Cursor, Qoder.</desc>
   <defs>
     <linearGradient id="tc-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t['bg_0']}"/><stop offset="1" stop-color="{t['bg_1']}"/></linearGradient>
     <radialGradient id="tc-glow" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="{t['glow_strong']}" stop-opacity=".38"/><stop offset="1" stop-color="{t['glow_dim']}" stop-opacity="0"/></radialGradient>

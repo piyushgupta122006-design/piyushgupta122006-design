@@ -28,7 +28,7 @@
     <rect x="720" width="480" height="370" fill="url(#p4-grid)"/>
     <rect width="1200" height="370" fill="url(#p4-glow)"/>
     <g class="p4-in p4-d1">
-      <text class="p4-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#1D4ED8">04 · COGNITIVE WELLNESS · WEB &amp; ANDROID</text>
+      <text class="p4-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#1D4ED8">05 · COGNITIVE WELLNESS · WEB &amp; ANDROID</text>
       <text class="p4-serif" x="54" y="126" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#0F172A">StressSense</text>
       <text class="p4-sans" x="56" y="166" font-size="16.5" fill="#475569">Real-time stress level detection and wellness tracking platform.</text>
       <text class="p4-mono" x="56" y="200" font-size="12.2" fill="#0369A1"><tspan fill="#1D4ED8">BUILT ›</tspan> Burnout monitoring, cognitive wellness flow &amp; cross-platform build</text>
@@ -63,6 +63,6 @@
       <text class="p4-mono" x="1176" y="270" text-anchor="end" font-size="10.5" letter-spacing="1.4" fill="#475569">REAL-TIME WELLNESS TRACKING · WEB + ANDROID</text>
     </g></g>
     <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#2563EB" stroke-opacity=".28"/>
-    <rect class="p4-trace" style="animation-delay:-5.1s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p4-trace)" stroke-width="1.6" stroke-linecap="round"/>
+    <rect class="p4-trace" style="animation-delay:-5.6s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p4-trace)" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 </svg>

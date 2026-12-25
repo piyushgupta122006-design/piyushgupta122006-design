@@ -28,7 +28,7 @@
     <rect x="720" width="480" height="370" fill="url(#p1-grid)"/>
     <rect width="1200" height="370" fill="url(#p1-glow)"/>
     <g class="p1-in p1-d1">
-      <text class="p1-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#38BDF8">01 · DESKTOP AI ASSISTANT · PRIVATE REPO</text>
+      <text class="p1-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#38BDF8">02 · DESKTOP AI ASSISTANT · PRIVATE REPO</text>
       <text class="p1-serif" x="54" y="126" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F1F5F9">Kairo AI<tspan class="p1-serif" font-size="22" font-style="italic" fill="#BAE6FD" dx="14">Desktop-First</tspan></text>
       <text class="p1-sans" x="56" y="166" font-size="16.5" fill="#94A3B8">Desktop-first AI assistant engineered for local automation and workflows.</text>
       <text class="p1-mono" x="56" y="200" font-size="12.2" fill="#BAE6FD"><tspan fill="#38BDF8">BUILT ›</tspan> Python core engine, TypeScript UI layer &amp; Windows batch scripts</text>
@@ -87,6 +87,6 @@
       </g>
     </g></g>
     <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#38BDF8" stroke-opacity=".22"/>
-    <rect class="p1-trace" style="animation-delay:0.0s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p1-trace)" stroke-width="1.6" stroke-linecap="round"/>
+    <rect class="p1-trace" style="animation-delay:-1.4s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p1-trace)" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 </svg>

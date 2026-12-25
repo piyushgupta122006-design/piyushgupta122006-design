@@ -22,7 +22,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/about-intro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/about-intro.svg">
-  <img src="assets/dark/about-intro.svg" width="100%" alt="About Piyush Gupta: CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science (2022–2024). Secondary CR. Favorite language JavaScript and JS frameworks; building Kairo AI, FYCS Study Hub, Flash Crush-Files and StressSense.">
+  <img src="assets/dark/about-intro.svg" width="100%" alt="About Piyush Gupta: CS Undergrad (SYCS) at BNN College Bhiwandi (Sem 1: 7.09, Sem 2: 7.27, Sem 3: 7.73). HSC Science (2022–2024). Secondary CR. Favorite language JavaScript and JS frameworks; shipped KavachScan and building Kairo AI, FYCS Study Hub, Flash Crush-Files and StressSense.">
 </picture>
 
 <picture>
@@ -41,6 +41,20 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/light/title-work.svg">
   <img src="assets/dark/title-work.svg" width="100%" alt="03 Selected work — Products, built with intent.">
 </picture>
+
+<a href="https://github.com/piyushgupta122006-design/KavachScan">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-kavachscan.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/project-kavachscan.svg">
+    <img src="assets/dark/project-kavachscan.svg" width="100%" alt="KavachScan v1.0.0: pre-click risk triage for Indian UPI QR scams, phishing URLs and malicious Android APKs. FastAPI, React, Vite, Docker, Render, Vercel.">
+  </picture>
+</a>
+<p align="center">
+  <a href="https://kavachscan.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-kavachscan.vercel.app-1E3A8A?style=for-the-badge&labelColor=0F172A&logoColor=BAE6FD&logo=vercel" alt="KavachScan live demo"></a>
+  <a href="https://kavachscan-api.onrender.com/api/health"><img src="https://img.shields.io/badge/API_Health-Render-1E3A8A?style=for-the-badge&labelColor=0F172A&logoColor=BAE6FD&logo=render" alt="KavachScan API health"></a>
+  <a href="https://github.com/piyushgupta122006-design/KavachScan"><img src="https://img.shields.io/badge/Repository-KavachScan-1E3A8A?style=for-the-badge&labelColor=0F172A&logoColor=BAE6FD&logo=github" alt="KavachScan repository"></a>
+  <a href="https://github.com/piyushgupta122006-design/KavachScan/releases"><img src="https://img.shields.io/badge/Release-v1.0.0-1E3A8A?style=for-the-badge&labelColor=0F172A&logoColor=BAE6FD&logo=github" alt="KavachScan release v1.0.0"></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-kairo-ai.svg">
@@ -103,7 +117,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/tech-constellation.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/tech-constellation.svg">
-  <img src="assets/dark/tech-constellation.svg" width="100%" alt="Tech stack: JavaScript (favorite), TypeScript, Python, Java, React, Next.js, Tailwind CSS, Node.js, Express, Firebase, Supabase, Vercel, Gemini, Claude, ChatGPT, Antigravity, Cursor, Qoder.">
+  <img src="assets/dark/tech-constellation.svg" width="100%" alt="Tech stack: JavaScript (favorite), TypeScript, Python, Java, React, Next.js, Tailwind CSS, FastAPI, Node.js, Express, Firebase, Supabase, SQLite, Docker, Render, Vercel, Gemini, Claude, ChatGPT, Antigravity, Cursor, Qoder.">
 </picture>
 
 <picture>

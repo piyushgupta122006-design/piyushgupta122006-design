@@ -28,7 +28,7 @@
     <rect x="720" width="480" height="370" fill="url(#p2-grid)"/>
     <rect width="1200" height="370" fill="url(#p2-glow)"/>
     <g class="p2-in p2-d1">
-      <text class="p2-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#1D4ED8">02 · EDTECH PORTAL · TEAM COLLABORATION</text>
+      <text class="p2-mono" x="56" y="62" font-size="12" letter-spacing="2.4" fill="#1D4ED8">03 · EDTECH PORTAL · TEAM COLLABORATION</text>
       <text class="p2-serif" x="54" y="126" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#0F172A">FYCS Study Hub</text>
       <text class="p2-sans" x="56" y="166" font-size="16.5" fill="#475569">Mobile-first CS portal for notes, practicals, PYQs &amp; assignments.</text>
       <text class="p2-mono" x="56" y="200" font-size="12.2" fill="#0369A1"><tspan fill="#1D4ED8">BUILT ›</tspan> Primary: Rishikesh Sahu · Secondary: Piyush Gupta (Google Auth + AI)</text>
@@ -63,6 +63,6 @@
       </g>
     </g></g>
     <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#2563EB" stroke-opacity=".28"/>
-    <rect class="p2-trace" style="animation-delay:-1.7s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p2-trace)" stroke-width="1.6" stroke-linecap="round"/>
+    <rect class="p2-trace" style="animation-delay:-2.8s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p2-trace)" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 </svg>
